@@ -1,0 +1,11 @@
+{
+  "name": "INK — A Chain Reaction Game",
+  "short_name": "INK",
+  "start_url": "./",
+  "scope": "./",
+  "display": "fullscreen",
+  "display_override": ["fullscreen", "standalone"],
+  "orientation": "landscape",
+  "background_color": "#162124",
+  "theme_color": "#1d2929"
+}
